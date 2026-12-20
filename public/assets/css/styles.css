@@ -130,3 +130,6 @@ a.stat-card:hover { border-color: var(--brand); }
 .cover-tag { position: absolute; top: .5rem; left: .5rem; background: var(--accent); color: var(--ink); font-size: .7rem; font-weight: 800; padding: .15rem .5rem; border-radius: .35rem; }
 .drop-zone { border: 2px dashed #c3ccd4; border-radius: .9rem; padding: 1rem; text-align: center; color: var(--muted); }
 .drop-zone.over { border-color: var(--brand); background: var(--brand-light); }
+.toast-danger { background: #8f1e18; }
+.toast-info, .toast-warning { background: #0b4a5f; }
+@media print { aside, header, nav, footer, form, #toastBox, .no-print { display: none !important; } .lg\:pl-64 { padding-left: 0 !important; } }
